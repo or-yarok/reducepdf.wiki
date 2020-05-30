@@ -1,1 +1,2 @@
-Welcome to the reducepdf wiki!
+# Welcome to the reducepdf wiki!
+## 
